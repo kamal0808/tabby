@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Tabby",
+  "version": "0.1.0",
+  "description": "Bare-minimum Chrome extension for the Tabby project.",
+  "action": {
+    "default_title": "Tabby",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs", "sessions"],
+  "background": {
+    "service_worker": "sorter.js"
+  }
+  
+}
